@@ -59,3 +59,5 @@ git push
 ```
 
 Then go to GitHub and open a **Pull Request** from your branch to `main`.
+
+PR for CI homework submission
